@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wedding Photography</title>
+  
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto&display=swap" rel="stylesheet">
+  
+
+
+  <!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+/* Body & Paragraphs */
+
+/* Headings */
+h3, h4, h5, h6 {
+  font-family: 'Playfair Display', serif;
+  color: #5a2d2d;
+  margin-bottom: 1rem;
+}
+
+
+h5 {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+/* Buttons */
+.btn {
+  font-family: 'Lora', serif;
+  font-weight: 700;
+}
+</style>
+
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+    }
+
+    /* Transparent Navbar */
+    .navbar {
+      background-color: rgba(255, 255, 255, 0.1) !important;
+      backdrop-filter: blur(10px);
+    }
+
+    .navbar a {
+      color: #fff !important;
+      font-weight: 500;
+    }
+
+    /* Hero Section */
+    .hero {
+      height: 100vh;
+      background: url('https://images.unsplash.com/photo-1524492449090-1f38b0bcd4b6?auto=format&fit=crop&w=1950&q=80') no-repeat center center/cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 4rem;
+      font-weight: 700;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 2rem;
+      text-align: center;
+    }
+
+    .portfolio img {
+      width: 100%;
+      border-radius: 10px;
+      transition: transform 0.3s ease;
+    }
+
+    .portfolio img:hover {
+      transform: scale(1.05);
+    }
+
+    .footer {
+      background-color: #222;
+      color: #fff;
+      padding: 3rem 0;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">WeddingPix</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav" style="height: 80px;">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="#home">HOME</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portfolio">SERVICES</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">ABOUT US</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">BLOGS</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">CONTACT US</a></li>
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+<section id="home" class="hero position-relative">
+  <video autoplay muted loop playsinline class="w-100 h-100 position-absolute top-0 start-0 object-fit-cover">
+    <source src="photo.mp4" type="video/mp4">
+    </video>
+  <!-- Overlay -->
+  <div class="overlay position-absolute top-0 start-0 w-100 h-100" style="background-color: rgba(0,0,0,0.4);"></div>
+  
+  <!-- Text Content -->
+  <div class="container position-relative text-center text-white" style="z-index: 2;">
+    <h1 class="display-4 fw-bold">Make A Wonderful Story<br>
+    For Your Wedding</h1>
+  
+    <a href="#portfolio" class="btn btn-light btn-lg mt-3">View Portfolio</a>
+  </div>
+</section>
+
+<style>
+.hero {
+  height: 100vh;
+  overflow: hidden;
+}
+
+.hero video {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+
+.hero .overlay {
+  z-index: 1;
+}
+</style>
+
+ 
+
+
+ <!-- Three Paragraph Section -->
+<section id="about" class="py-5 bg-light">
+  <div class="container">
+    
+    <div class="row g-4">
+      
+      <!-- Large Column -->
+      <div class="col-lg-6">
+        <div class="p-4 bg-white shadow-sm rounded">
+          <h3>Kaushik Digital – Premium Wedding Photographers in India
+          </h3>
+          <p>
+            We are passionate wedding photographers dedicated to capturing the most beautiful and emotional moments of your special day. Our goal is to tell your love story through timeless and elegant imagery, making every moment unforgettable.
+          </p>
+        </div>
+      </div>
+
+      <!-- Small Column 1 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="p-4 bg-white shadow-sm rounded">
+          <h4>Professional In-House Team
+          </h4>
+          <p>
+            When you choose Kaushik Digital as your Best Wedding Photographer in Delhi NCR, you can expect a personalized and professional approach. We believe in building a strong connection with our clients, understanding their vision and preferences, and translating them into stunning visuals.
+
+
+          </p>
+        </div>
+      </div>
+
+      <!-- Small Column 2 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="p-4 bg-white shadow-sm rounded">
+          <h4>100% Customer Satisfaction Record
+          </h4>
+          <p>
+            Making our clients happy with the optimal results, is what we are delivering till now. Your satisfaction and happiness are our utmost priority, and we are committed to exceeding your expectations in every aspect.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<style>
+.section-title {
+  text-align: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 3rem;
+}
+
+#about .p-4 {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#about .p-4:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+</style>
+
+
+
+<!-- Couples Small Boxes Section -->
+<section id="couples" class="py-5">
+  <div class="container">
+  
+    <div class="row g-4 justify-content-center">
+
+      <!-- Couple 1 -->
+      <div class="col-md-4">
+        
+          <img src="https://rajeshdigital.com/wp-content/uploads/2025/08/5-scaled.jpg" class="card-img-top rounded">
+          <div class="card-body" style="text-align: center; padding-top: 15px;">
+            <h5 class="card-title">MEENU & ABHI</h5>
+            <p>View Details</p>
+          </div>
+        </div>
+      
+
+      <!-- Couple 2 -->
+      <div class="col-md-4">
+          <img src="https://rajeshdigital.com/wp-content/uploads/2025/08/10-scaled.jpg" class="card-img-top rounded">
+          <div class="card-body" style="text-align: center; padding-top: 15px;">
+            <h5 class="card-title">GEETANJALI & SUNIL</h5>
+            <p>View Details</p>
+          </div>
+        </div>
+
+      <!-- Couple 3 -->
+      <div class="col-md-4">
+        
+          <img src="https://rajeshdigital.com/wp-content/uploads/2025/08/A-5-scaled.jpg" class="card-img-top rounded">
+          <div style="text-align: center; padding-top: 15px;">
+            <h5 class="card-title">CHANDNI & DIGESH</h5>
+            <p>View Details</p>
+          </div>
+        </div>
+    
+
+      <div class="col-md-4">
+        
+          <img src="https://rajeshdigital.com/wp-content/uploads/2025/08/4-scaled.jpg" class="card-img-top rounded">
+          <div style="text-align: center; padding-top: 15px;">
+            <h5 class="card-title">RAKHI & DEV</h5>
+            <p>View Details</p>
+          </div>
+        </div>
+
+
+
+        <div class="col-md-4">
+        
+          <img src="https://rajeshdigital.com/wp-content/uploads/2025/08/3-3-scaled.jpg" class="card-img-top rounded">
+          <div style="text-align: center; padding-top: 15px;">
+            <h5 class="card-title">RAGHUVIR & PRIYA</h5>
+            <p>View Details</p>
+          </div>
+        </div>
+
+
+<div class="col-md-4">
+  <img src="https://rajeshdigital.com/wp-content/uploads/2025/08/8-6-scaled.jpg"
+  class="card-img-top rounded">
+  <div style="text-align: center; padding-top: 15px;">
+    <h5 class="card-title">AMAN & KARISHMA</h5>
+    <p>view Details</p>
+  </div>
+  </div>
+</div>
+</div>
+</div>
+
+
+</section>
+
+<style>
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 3rem;
+}
+
+.card img {
+  height: 250px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.card img:hover {
+  transform: scale(1.05);
+}
+
+.card h5 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+}
+
+.card p a {
+  color: #5a2d2d;
+  font-weight: 500;
+}
+
+.card p a:hover {
+  color: #d4af37;
+}
+</style>
+
+
+<!-- Couple Showcase Section -->
+<section id="couple-showcase" class="position-relative py-5" style="margin-bottom: 60px;">
+  <!-- Background Image -->
+  <div class="position-absolute top-0 start-0 w-100 h-100" style="background: url('https://img.pikbest.com/photo/20241229/indian-wedding-couple-with-marriage-dress_11318596.jpg!bw700') center/cover no-repeat; z-index: 1;"></div>
+  
+  <!-- Overlay to darken background -->
+  <div class="position-absolute top-0 start-0 w-100 h-100" style="background-color: rgba(0,0,0,0.4); z-index: 2;"></div>
+
+  
+
+
+    </div>
+  </div>
+</section>
+
+<style>
+#couple-showcase {
+  height: 80vh;
+  position: relative;
+}
+
+#couple-showcase .small-img img {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#couple-showcase .small-img img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+#couple-showcase h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+</style>
+
+
+<!-- Contact Us Section with Background -->
+<section id="contact" class="position-relative py-5" style="padding-top: 30px;">
+  <!-- Background Image -->
+  <div class="position-absolute top-0 start-0 w-100 h-100" 
+       style="background: url('https://shaadiwish.com/blog/wp-content/uploads/2020/05/coordinated-family-portraits.jpg') center/cover no-repeat; z-index: 1;"></div>
+
+  <!-- Overlay to darken background -->
+  <div class="position-absolute top-0 start-0 w-100 h-100" 
+       style="background-color: rgba(0,0,0,0.55); z-index: 2;"></div>
+
+  <div class="container position-relative" style="z-index: 3;">
+    <div class="row align-items-center text-white">
+
+      <!-- Left Text -->
+      <div class="col-lg-5 mb-5 mb-lg-0">
+        <h2 class="fw-bold mb-3" style="font-family: 'Playfair Display', serif; font-size: 2.8rem;">
+          Contact US
+        </h2>
+        <p style="font-family: 'Lora', serif; font-size: 1.1rem; line-height: 1.8;">
+          If you have planned your wedding this year, BOOK US to get clicked by our famous wedding photographer’s team. CALL NOW to get a cost-effective estimate pricing.
+
+
+        </p>
+        <p class="fw-semibold" style="font-family: 'Lora', serif;">
+          📞 <span>+91 98765 43210</span><br>
+          📧 <span>info@kaushikdigital.com
+              </span><br>
+          📍 <span>Nangloi West Delhi, India</span>
+        </p>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="col-lg-7">
+        <form class="bg-white bg-opacity-75 p-4 p-md-5 rounded-4 shadow-lg">
+          <div class="row g-3">
+
+            <!-- Name -->
+            <div class="col-md-6">
+              <input type="text" class="form-control" placeholder="Your Name" required>
+            </div>
+
+            <!-- Email -->
+            <div class="col-md-6">
+              <input type="email" class="form-control" placeholder="Your Email" required>
+            </div>
+
+            <!-- Phone -->
+            <div class="col-12">
+              <input type="text" class="form-control" placeholder="Phone Number" required>
+            </div>
+
+            <!-- Date -->
+            <div class="col-12">
+              <input type="text" class="form-control" placeholder="Date of Event" required>
+            </div>
+
+            <!-- Budget -->
+            <div class="col-12">
+              <textarea class="form-control" rows="5" placeholder="Budget" required></textarea>
+            </div>
+
+            <!-- Submit Button -->
+            <div class="col-12 text-center">
+              <button type="submit" class="btn btn-primary btn-lg mt-3">Send Message</button>
+            </div>
+
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<style>
+/* Contact Section Styling */
+form .form-control {
+  border-radius: 10px;
+  padding: 12px 15px;
+  font-family: 'Lora', serif;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+form .form-control:focus {
+  border-color: #d4af37;
+  box-shadow: 0 0 5px rgba(212,175,55,0.5);
+  outline: none;
+}
+
+form .btn-primary {
+  background-color: #d4af37;
+  border: none;
+  font-weight: 700;
+  font-family: 'Lora', serif;
+  padding: 12px 40px;
+  transition: background-color 0.3s ease;
+}
+
+form .btn-primary:hover {
+  background-color: #5a2d2d;
+  color: white;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  #contact h2 {
+    font-size: 2rem;
+  }
+}
+</style>
+
+
+<style>
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 3rem;
+}
+
+form .form-control {
+  border-radius: 10px;
+  padding: 12px 15px;
+  font-family: 'Lora', serif;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+form .form-control:focus {
+  border-color: #d4af37;
+  box-shadow: 0 0 5px rgba(212,175,55,0.5);
+  outline: none;
+}
+
+form .btn-primary {
+  background-color: #d4af37;
+  border: none;
+  font-weight: 700;
+  font-family: 'Lora', serif;
+  padding: 12px 40px;
+  transition: background-color 0.3s ease;
+}
+
+form .btn-primary:hover {
+  background-color: #5a2d2d;
+  color: white;
+}
+</style>
+
+
+
+<!-- Footer Section -->
+<footer class="footer text-light pt-5 pb-4" style="background-color: #0a0a0a;">
+  <div class="container">
+    <div class="row gy-5">
+
+      <!-- About -->
+      <div class="col-lg-4 col-md-6">
+        <h3 class="fw-bold mb-3" style="color: #d4af37; font-family: 'Playfair Display', serif;">WeddingPix</h3>
+        <p style="font-family: 'Lora', serif; font-size: 1.05rem; line-height: 1.7; color: #ddd;">
+          Capturing your love stories with passion and elegance.  
+          Every moment, every smile — framed in timeless memories that last forever.
+        </p>
+        <div class="d-flex gap-3 mt-4">
+          <a href="#" class="text-decoration-none text-light fs-4"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-decoration-none text-light fs-4"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="text-decoration-none text-light fs-4"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" class="text-decoration-none text-light fs-4"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-lg-4 col-md-6">
+        <h4 class="fw-bold mb-3" style="color: #d4af37; font-family: 'Playfair Display', serif;">Quick Links</h4>
+        <ul class="list-unstyled" style="font-family: 'Lora', serif; font-size: 1.05rem;">
+          <li class="mb-2"><a href="#home" class="text-decoration-none text-light">Home</a></li>
+          <li class="mb-2"><a href="#about" class="text-decoration-none text-light">About Us</a></li>
+          <li class="mb-2"><a href="#gallery" class="text-decoration-none text-light">Gallery</a></li>
+          <li class="mb-2"><a href="#services" class="text-decoration-none text-light">Services</a></li>
+          <li class="mb-2"><a href="#contact" class="text-decoration-none text-light">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="col-lg-4 col-md-12">
+        <h4 class="fw-bold mb-3" style="color: #d4af37; font-family: 'Playfair Display', serif;">Contact Info</h4>
+        <p style="font-family: 'Lora', serif; color: #ccc; margin-bottom: 10px;">
+          <i class="bi bi-geo-alt-fill" style="color: #d4af37;"></i> Delhi, India
+        </p>
+        <p style="font-family: 'Lora', serif; color: #ccc; margin-bottom: 10px;">
+          <i class="bi bi-telephone-fill" style="color: #d4af37;"></i> +91 98765 43210
+        </p>
+        <p style="font-family: 'Lora', serif; color: #ccc;">
+          <i class="bi bi-envelope-fill" style="color: #d4af37;"></i> hello@weddingpix.com
+        </p>
+      </div>
+    </div>
+
+    <!-- Divider -->
+    <hr style="border-color: rgba(255,255,255,0.15); margin: 40px 0;">
+
+    <!-- Bottom Line -->
+    <div class="text-center" style="font-family: 'Lora', serif; color: #aaa; font-size: 1rem;">
+      © 2025 <span style="color:#d4af37;">WeddingPix</span> | Crafted with 💛 & creativity for everlasting memories
+    </div>
+  </div>
+</footer>
+
+<!-- Bootstrap Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
